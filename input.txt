@@ -1,0 +1,68 @@
+Welcome to CodeAlpha Internship Program.
+
+For Technical Support:
+[support@gmail.com](mailto:support@gmail.com)
+[helpdesk@codealpha.tech](mailto:helpdesk@codealpha.tech)
+[tech.team@services.com](mailto:tech.team@services.com)
+
+Human Resources Department:
+[hr@company.com](mailto:hr@company.com)
+[recruitment.team@yahoo.com](mailto:recruitment.team@yahoo.com)
+[careers@codealpha.tech](mailto:careers@codealpha.tech)
+
+Management Team:
+[manager123@business.org](mailto:manager123@business.org)
+[projectlead@company.com](mailto:projectlead@company.com)
+[director.office@gmail.com](mailto:director.office@gmail.com)
+
+Sales Department:
+[sales@business.org](mailto:sales@business.org)
+[marketing.team@gmail.com](mailto:marketing.team@gmail.com)
+[customersupport@enterprise.com](mailto:customersupport@enterprise.com)
+
+Development Team:
+[developer1@techmail.com](mailto:developer1@techmail.com)
+[developer2@techmail.com](mailto:developer2@techmail.com)
+[backend.engineer@software.org](mailto:backend.engineer@software.org)
+[frontend.dev@gmail.com](mailto:frontend.dev@gmail.com)
+[fullstack.team@yahoo.com](mailto:fullstack.team@yahoo.com)
+
+Finance Department:
+[finance@company.com](mailto:finance@company.com)
+[accounts@business.org](mailto:accounts@business.org)
+[billing.support@gmail.com](mailto:billing.support@gmail.com)
+
+Education Contacts:
+[principal@school.edu](mailto:principal@school.edu)
+[teacher.office@school.edu](mailto:teacher.office@school.edu)
+[student.helpdesk@college.edu](mailto:student.helpdesk@college.edu)
+
+Client Contacts:
+[client01@gmail.com](mailto:client01@gmail.com)
+[client02@yahoo.com](mailto:client02@yahoo.com)
+[client03@outlook.com](mailto:client03@outlook.com)
+[client04@company.org](mailto:client04@company.org)
+[client05@business.net](mailto:client05@business.net)
+
+Additional Contacts:
+[john.doe@gmail.com](mailto:john.doe@gmail.com)
+[jane.smith@yahoo.com](mailto:jane.smith@yahoo.com)
+[alex.wilson@company.com](mailto:alex.wilson@company.com)
+[michael.brown@enterprise.org](mailto:michael.brown@enterprise.org)
+[sarah.johnson@services.net](mailto:sarah.johnson@services.net)
+[robert.taylor@gmail.com](mailto:robert.taylor@gmail.com)
+[emily.davis@yahoo.com](mailto:emily.davis@yahoo.com)
+[daniel.clark@business.org](mailto:daniel.clark@business.org)
+[olivia.martin@company.com](mailto:olivia.martin@company.com)
+[william.thomas@gmail.com](mailto:william.thomas@gmail.com)
+
+Random text without emails.
+This line should be ignored.
+Another random sentence here.
+
+Emergency Contacts:
+[admin@organization.org](mailto:admin@organization.org)
+[security.team@gmail.com](mailto:security.team@gmail.com)
+[network.support@techmail.com](mailto:network.support@techmail.com)
+[system.admin@yahoo.com](mailto:system.admin@yahoo.com)
+[database.manager@company.com](mailto:database.manager@company.com)
